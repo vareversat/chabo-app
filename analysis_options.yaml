@@ -16,7 +16,6 @@ analyzer:
     - windows/**
     - macos/**
     - linux/**
-  plugins:
-    - dart_code_metrics
+
 
 
